@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" width="240" height="160" role="img" aria-label="AI Usage Limits dashboard preview">
+  <rect width="240" height="160" rx="12" fill="#FBFAF6"/>
+  <rect x="0.5" y="0.5" width="239" height="159" rx="11.5" fill="none" stroke="#E4E6E1"/>
+
+  <!-- Header -->
+  <rect x="14" y="12" width="18" height="18" rx="5" fill="#0B292B"/>
+  <path fill-rule="evenodd" d="M18.5 15.8 H27.5 L27.2 17.5 L23.9 20.6 L27.2 23.8 L27.5 26.2 H18.5 L18.8 23.8 L22.1 20.6 L18.8 17.5 Z" fill="#F5D6A0"/>
+  <text x="38" y="25" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1D2421">AI Usage Limits</text>
+  <rect x="176" y="13" width="50" height="16" rx="5" fill="#FFFFFF" stroke="#E4E6E1"/>
+  <text x="201" y="24" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="7.5" fill="#1D2421">Check now</text>
+
+  <!-- Overview card -->
+  <rect x="14" y="38" width="212" height="74" rx="8" fill="#FFFFFF" stroke="#E4E6E1"/>
+
+  <!-- Row 1: Claude 18% -->
+  <text x="23" y="52" font-family="ui-sans-serif, system-ui, sans-serif" font-size="7.5" font-weight="600" fill="#1D2421">Claude</text>
+  <rect x="78" y="46.5" width="112" height="6" rx="3" fill="#ECEBE5"/>
+  <rect x="78" y="46.5" width="24" height="6" rx="3" fill="#2F7D5B"/>
+  <text x="216" y="52" text-anchor="end" font-family="ui-sans-serif, system-ui, sans-serif" font-size="7.5" font-weight="600" fill="#1D2421">18%</text>
+
+  <!-- Row 2: Codex 42% -->
+  <text x="23" y="68" font-family="ui-sans-serif, system-ui, sans-serif" font-size="7.5" font-weight="600" fill="#1D2421">Codex</text>
+  <rect x="78" y="62.5" width="112" height="6" rx="3" fill="#ECEBE5"/>
+  <rect x="78" y="62.5" width="47" height="6" rx="3" fill="#2F7D5B"/>
+  <text x="216" y="68" text-anchor="end" font-family="ui-sans-serif, system-ui, sans-serif" font-size="7.5" font-weight="600" fill="#1D2421">42%</text>
+
+  <!-- Row 3: Grok Build 12% -->
+  <text x="23" y="84" font-family="ui-sans-serif, system-ui, sans-serif" font-size="7.5" font-weight="600" fill="#1D2421">Grok Build</text>
+  <rect x="78" y="78.5" width="112" height="6" rx="3" fill="#ECEBE5"/>
+  <rect x="78" y="78.5" width="16" height="6" rx="3" fill="#2F7D5B"/>
+  <text x="216" y="84" text-anchor="end" font-family="ui-sans-serif, system-ui, sans-serif" font-size="7.5" font-weight="600" fill="#1D2421">12%</text>
+
+  <!-- Row 4: Antigravity 68% -->
+  <text x="23" y="100" font-family="ui-sans-serif, system-ui, sans-serif" font-size="7.5" font-weight="600" fill="#1D2421">Antigravity</text>
+  <rect x="78" y="94.5" width="112" height="6" rx="3" fill="#ECEBE5"/>
+  <rect x="78" y="94.5" width="76" height="6" rx="3" fill="#C7811A"/>
+  <text x="216" y="100" text-anchor="end" font-family="ui-sans-serif, system-ui, sans-serif" font-size="7.5" font-weight="600" fill="#1D2421">68%</text>
+
+  <!-- Bottom step chart strip -->
+  <rect x="14" y="119" width="212" height="29" rx="7" fill="#FFFFFF" stroke="#E4E6E1"/>
+  <line x1="24" y1="141" x2="216" y2="141" stroke="#E4E6E1" stroke-width="1"/>
+  <path d="M24 141 H62 V136 H104 V131 H154 V126 H216 V141 Z" fill="#3F6E93" fill-opacity="0.12"/>
+  <path d="M24 141 H62 V136 H104 V131 H154 V126 H216" fill="none" stroke="#3F6E93" stroke-width="1.8" stroke-linejoin="round"/>
+  <circle cx="62" cy="136" r="2.2" fill="#3F6E93"/>
+  <circle cx="104" cy="131" r="2.2" fill="#3F6E93"/>
+  <circle cx="154" cy="126" r="2.2" fill="#3F6E93"/>
+</svg>

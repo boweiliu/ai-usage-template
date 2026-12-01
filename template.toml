@@ -1,0 +1,51 @@
+# Machine-readable manifest for this template. The sibling
+# template.md holds the prose, the Requirements list, and the two
+# append-only history logs; this file is authoritative for everything
+# below. Both are generated together -- validate_template.py fails if
+# they disagree.
+format = "v2"
+
+[template]
+slug = "ai-usage-limits"
+title = "AI Usage Limits"
+description = "Tracks AI tool plan usage limits and per-chat attribution across Claude, ChatGPT (Codex), Antigravity, OpenCode Go, and Grok Build."
+thumbnail = "template.svg"
+version = "v1"
+
+# How this template is DERIVED from the workspace it came from. An
+# update re-runs this recipe rather than diffing two repos, which is what
+# keeps an exclusion excluded even though the thing still exists upstream.
+[recipe]
+include = ["system/apps/ai_usage", "system/supervisord.conf.d/ai-usage.conf"]
+data_include = []
+exclude = [
+    "data/.apps/ai-usage",
+    "data/memories",
+    ".claude/settings.json",
+    "system/apps/chat (PR #1167 in-chat notes feature omitted)",
+]
+modification_rules = [
+    "bundle the standalone external-repo app under system/apps/ai_usage with a bootable supervisord drop-in pointing there",
+    "replace personal private-repo references in docs and changelog with neutral wording",
+]
+
+[requirements]
+
+[requirements.llm]
+method = "keyless"
+
+[[requirements.adaptation]]
+summary = "move the bundled app out of system/apps/ai_usage into an external repo with separate git history"
+resolution = "follow the six separate-history setup steps in template.md to move the app to .external_worktrees/ai-usage/, initialize a fresh repo, rewire ai-usage.conf to the editable tool install, and remove system/apps/ai_usage"
+
+[[requirements.adaptation]]
+summary = "Claude activity hooks in .claude/settings.json are not auto-installed"
+resolution = "optionally add UserPromptSubmit, Stop, and PostToolUse hooks pointing at hooks/report_chat_activity.sh for sharper Claude turn boundaries"
+
+[[requirements.adaptation]]
+summary = "default port 8517 may conflict with an existing workspace app"
+resolution = "change AI_USAGE_PORT and forward_port.py --url in system/supervisord.conf.d/ai-usage.conf if 8517 is already taken"
+
+[environment]
+apt = []
+env_d_units = []
